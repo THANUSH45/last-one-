@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "rating": 4.7,
+    "icon": "\ud83c\udfa7",
+    "description": "Wireless headphones with deep bass, soft ear cushions, and long battery life."
+  },
+  {
+    "id": 2,
+    "name": "Swift Smartwatch",
+    "category": "Electronics",
+    "price": 3299,
+    "rating": 4.5,
+    "icon": "\u231a",
+    "description": "A stylish smartwatch with fitness tracking, notifications, and health monitoring."
+  },
+  {
+    "id": 3,
+    "name": "Urban Backpack",
+    "category": "Fashion",
+    "price": 1299,
+    "rating": 4.3,
+    "icon": "\ud83c\udf92",
+    "description": "Durable backpack with laptop section, water-resistant material, and modern design."
+  },
+  {
+    "id": 4,
+    "name": "Classic Sneakers",
+    "category": "Fashion",
+    "price": 1999,
+    "rating": 4.6,
+    "icon": "\ud83d\udc5f",
+    "description": "Comfortable sneakers for daily wear with breathable fabric and lightweight sole."
+  },
+  {
+    "id": 5,
+    "name": "Desk Lamp Pro",
+    "category": "Home",
+    "price": 899,
+    "rating": 4.2,
+    "icon": "\ud83d\udca1",
+    "description": "Adjustable LED desk lamp with eye-care lighting and brightness control."
+  },
+  {
+    "id": 6,
+    "name": "Ceramic Mug Set",
+    "category": "Home",
+    "price": 599,
+    "rating": 4.4,
+    "icon": "\u2615",
+    "description": "Premium ceramic mug set for coffee, tea, and daily use."
+  },
+  {
+    "id": 7,
+    "name": "Yoga Mat Flex",
+    "category": "Fitness",
+    "price": 799,
+    "rating": 4.1,
+    "icon": "\ud83e\uddd8",
+    "description": "Non-slip yoga mat suitable for workouts, stretching, and meditation."
+  },
+  {
+    "id": 8,
+    "name": "Hydro Bottle",
+    "category": "Fitness",
+    "price": 499,
+    "rating": 4.5,
+    "icon": "\ud83e\udd64",
+    "description": "Reusable water bottle with leak-proof cap and stainless-steel insulation."
+  },
+  {
+    "id": 9,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1799,
+    "rating": 4.6,
+    "icon": "\ud83d\udd0a",
+    "description": "Portable speaker with rich audio, splash resistance, and Bluetooth connectivity."
+  }
+]
